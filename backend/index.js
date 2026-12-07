@@ -31,7 +31,7 @@ app.post('/api/appointments', async (req, res) => {
     const { patientName, email, phone, dateTime, reason } = req.body;
     
     const query = `
-      INSERT INTO appointments (patientName, email, phone, dateTime, reason, status) 
+      INSERT INTO appointments (patientname, email, phone, datetime, reason, status)
       VALUES (?, ?, ?, ?, ?, 'Pending')
     `;
     
@@ -79,7 +79,7 @@ app.post('/api/feedback', async (req, res) => {
 
     const query = `
       INSERT INTO feedback 
-      (visitDate, serviceUsed, overallExperience, waitingTime, staffInteraction, concernExplained, whatWorkedWell, whatToImprove) 
+      (visitdate, serviceused, overallexperience, waitingtime, staffinteraction, concernexplained, whatworkedwell, whattoimprove)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?)
     `;
     
